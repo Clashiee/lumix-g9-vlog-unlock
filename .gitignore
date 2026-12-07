@@ -1,0 +1,29 @@
+# --- NEVER commit firmware or camera dumps ---
+# This repo contains research tooling only, never Panasonic firmware.
+*.bin
+*.fw
+*.upd
+*.UPD
+decoded/
+firmware/
+G9___V27/
+*ghidra*/
+*.gpr
+*.rep/
+
+# Camera block backups produced by g9_vlog_block_backup.py
+g9_vlog_block_backup_*.txt
+g9_vlog_block_backup_*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
