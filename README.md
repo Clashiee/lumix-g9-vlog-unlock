@@ -130,13 +130,27 @@ If anything in step 1 looks wrong, stop and do not continue.
 | `g9_vlog_block_backup.py` | Dump the 1 KiB config block to a timestamped file | **No** |
 | `g9_vlog_activate.py` | Prime gate + dirty flag (RAM), with read-back verify | RAM only; requires `--confirm-permanent` |
 
-## Credits
+## Credits & attribution
 
-- Service-mode USB transport and the `0x48/0x49` memory opcode: the **anthtogs**
-  `lumix-g9-ram-unlocker` project.
-- Persistent-flag approach inspired by **dm4uz3**'s permanent GH5 V-Log unlock.
-- G9-specific config-block / persistence mapping and on-hardware verification
-  by [**Clashiee**](https://github.com/Clashiee).
+This project builds directly on
+[**RCBoater21/GH5-VLog-Unlock**](https://github.com/RCBoater21/GH5-VLog-Unlock)
+and the prior work it credits.
+
+- Original V-Log L method and USB client: **@dm4uz3**. This repository does not
+  claim independent discovery of the method. The G9-specific memory locations
+  were mapped by static analysis of firmware 2.7 and verified on hardware by
+  [**Clashiee**](https://github.com/Clashiee).
+- Service-mode USB transport and the `0x48/0x49` memory opcode for the G9: the
+  **anthtogs** `lumix-g9-ram-unlocker` project.
+- The research builds on earlier contributions from
+  [ShaoCI-Hz/lumix-fullframe-reverse](https://github.com/ShaoCI-Hz/lumix-fullframe-reverse),
+  [flickering-star/lumix-firmware-research](https://github.com/flickering-star/lumix-firmware-research),
+  [gavenomix/lumix-gx8-usb-service](https://github.com/gavenomix/lumix-gx8-usb-service)
+  and other researchers listed in those projects. Full attribution and
+  third-party redistribution notes are in [NOTICE.md](NOTICE.md).
+
+No copyrighted camera firmware, license tokens, activation files, per-camera
+serials, or ROM backups are distributed here. Not affiliated with Panasonic.
 
 ## License
 
